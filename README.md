@@ -1,2 +1,2 @@
 # Projetos_Principais
-Projetos pessoal e para portifólio
+Projetos pessoais e para portifólio
